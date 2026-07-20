@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "source": "SEED-DATEN (Beispiele) – für Produktivdaten scripts/update-directories.js ausführen",
+    "retrievedAt": "2026-07-20T00:00:00.000Z",
+    "count": 3,
+    "seed": true
+  },
+  "banks": {
+    "12000": { "bic": "BKAUATWW", "name": "UniCredit Bank Austria" },
+    "20111": { "bic": "GIBAATWWXXX", "name": "Erste Bank" },
+    "32000": { "bic": "RLNWATWW", "name": "Raiffeisenlandesbank NÖ-Wien" }
+  }
+}

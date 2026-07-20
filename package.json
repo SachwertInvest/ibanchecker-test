@@ -1,0 +1,15 @@
+{
+  "name": "iban-service",
+  "version": "1.0.0",
+  "description": "IBAN-Validierung (alle Länder) + BIC-Lookup aus offiziellen, kostenlosen Bankverzeichnissen",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "update": "node scripts/update-directories.js",
+    "test": "node test/test.js"
+  },
+  "engines": { "node": ">=18" },
+  "optionalDependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "source": "SEED-DATEN (Beispiele) – für Produktivdaten scripts/update-directories.js ausführen",
+    "retrievedAt": "2026-07-20T00:00:00.000Z",
+    "count": 6,
+    "seed": true
+  },
+  "banks": {
+    "10000000": { "bic": "MARKDEF1100", "name": "Bundesbank Berlin" },
+    "10010010": { "bic": "PBNKDEFFXXX", "name": "Postbank Ndl der Deutsche Bank" },
+    "37040044": { "bic": "COBADEFFXXX", "name": "Commerzbank Köln" },
+    "43060967": { "bic": "GENODEM1GLS", "name": "GLS Gemeinschaftsbank" },
+    "50010517": { "bic": "INGDDEFFXXX", "name": "ING-DiBa" },
+    "70020270": { "bic": "HYVEDEMMXXX", "name": "UniCredit Bank" }
+  }
+}

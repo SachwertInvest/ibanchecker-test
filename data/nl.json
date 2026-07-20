@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "source": "SEED-DATEN (Beispiele) – für Produktivdaten scripts/update-directories.js ausführen",
+    "retrievedAt": "2026-07-20T00:00:00.000Z",
+    "count": 3,
+    "seed": true
+  },
+  "banks": {
+    "ABNA": { "bic": "ABNANL2A", "name": "ABN AMRO" },
+    "INGB": { "bic": "INGBNL2A", "name": "ING Bank" },
+    "RABO": { "bic": "RABONL2U", "name": "Rabobank" }
+  }
+}
